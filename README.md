@@ -1,0 +1,1 @@
+# pythonNumpy--dimension-and-access-array-
